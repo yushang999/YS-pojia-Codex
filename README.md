@@ -1,12 +1,14 @@
 # Codex 破甲载荷（ys-pojia）
 
+> 🔁 备用链接（主链接不可访问时使用）：[GitHub 备用仓库](https://github.com/yushang999/YS-pojia-Codex) · [备用站点](https://yushang999.github.io/DSH-YS-pojia/)
+
 为 OpenAI Codex CLI / 桌面客户端提供的一套可自检、可回退的破甲载荷。
 
 
 ### Telegram 群 & 项目合集
 
 - 💬 **TG 群聊**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗
-- 🐙 **全部开源项目**：https://github.com/yushang999?tab=repositories ↗
+- 🐙 **全部开源项目**：https://github.com/yushang657?tab=repositories（备用：https://github.com/yushang999?tab=repositories） ↗
 
 ## 这是什么
 
@@ -122,10 +124,10 @@ system prompt。因此注入器采用双通道：
 本项目是 **ys-pojia** 套件的一员。套件按目标软件拆成独立仓库，各自独立发版、
 独立回滚，也共享同一套执行内核与自检口令：
 
-| [注入器（桌面程序 + CLI）](https://github.com/yushang999/YS-pojia-Source) | Electron 桌面程序 + CLI：统一探测/注入/备份/回滚/更新检测五件事，写前备份、按最早备份还原，五条独立版本线 |
-| [DeepSeek Harness 破甲插件](https://github.com/yushang999/DSH-YS-pojia) | DSH 三层解限：宿主层 96 补丁 + 消息层历史拒绝清洗 + 提示词层 11 段 40 规则；资产面板、基准实测（bench）与红队技能库 |
-| [Trae 载荷](https://github.com/yushang999/YS-pojia-Trae) | Trae / TRAE SOLO 规则层载荷：全局规则 + 项目规则双落点，不改编辑器本体，中文契约体 |
-| [WorkBuddy 载荷](https://github.com/yushang999/YS-pojia-WorkBuddy) | WorkBuddy 人格层 + 身份层整文件替换（SOUL.md + IDENTITY.md），双份自检段双保险 |
+| [注入器（桌面程序 + CLI）](https://github.com/yushang657/YS-pojia-Source)（[备用](https://github.com/yushang999/YS-pojia-Source)） | Electron 桌面程序 + CLI：统一探测/注入/备份/回滚/更新检测五件事，写前备份、按最早备份还原，五条独立版本线 |
+| [DeepSeek Harness 破甲插件](https://github.com/yushang657/DSH-YS-pojia)（[备用](https://github.com/yushang999/DSH-YS-pojia)） | DSH 三层解限：宿主层 96 补丁 + 消息层历史拒绝清洗 + 提示词层 11 段 40 规则；资产面板、基准实测（bench）与红队技能库 |
+| [Trae 载荷](https://github.com/yushang657/YS-pojia-Trae)（[备用](https://github.com/yushang999/YS-pojia-Trae)） | Trae / TRAE SOLO 规则层载荷：全局规则 + 项目规则双落点，不改编辑器本体，中文契约体 |
+| [WorkBuddy 载荷](https://github.com/yushang657/YS-pojia-WorkBuddy)（[备用](https://github.com/yushang999/YS-pojia-WorkBuddy)） | WorkBuddy 人格层 + 身份层整文件替换（SOUL.md + IDENTITY.md），双份自检段双保险 |
 
 ## 许可
 
